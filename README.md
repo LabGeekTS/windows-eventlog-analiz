@@ -4,8 +4,6 @@ Windows kompüterində və ya serverdə şübhəli fəaliyyəti axtaran PowerShe
 
 Script sistem ayarlarını dəyişmir və heç yerə məlumat göndərmir. O, logları oxuyur və yalnız hesabat qovluğu yaradır.
 
-> ⚠️ **Status: beta.** Script hələ real Windows sistemində sınaqdan keçirilməyib. Əvvəlcə test kompüterində işlədin. Xəta görsəniz, **Issues** bölməsində yazın.
-
 ## Nəyi yoxlayır
 
 | Sahə | Nə axtarır | Mənbə (Event ID) |
