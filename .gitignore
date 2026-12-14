@@ -1,0 +1,8 @@
+# Hesabatlarda istifadeci adlari ve IP unvanlari var: repoya yuklemeyin
+EventAnaliz_*/
+hesabat.html
+tapintilar.csv
+qosulmalar.csv
+ugursuz_girisler.csv
+aktiv_elaqeler.csv
+*.evtx
